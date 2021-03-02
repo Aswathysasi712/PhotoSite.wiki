@@ -5,4 +5,4 @@ This is a Ruby on Rails application that implements only a LITTLE of a Photo Sha
 
 [http://127.0.0.1:3000/photo/index/id](http://127.0.0.1:3000/photo/index/id).
 
-PhotoSite application stores all the data inside of a database AND you must store the Photo files in AWS S3 services.
+PhotoSite application stores all the data inside of a database AND stores the Photo files in AWS S3 services.
