@@ -1,0 +1,3 @@
+Everything on the ruby on rails application seems to work perfectly fine. You can traverse to user's pages from users/index by clicking on their ID. You can also traverse to a commenter's page from photos/index/id by clicking on their name. All of this was displayed in the videos.
+
+After pulling the docker image to the amazon instance, when I tried to run the docker on the cloud,  the webpage opened using the corresponding public IPV4 DNS address was showing an error. The site can't be reached error was getting. I am not sure why it was happening because the docker pull command, build, container creation etc were working fine.
