@@ -1,0 +1,3 @@
+What happens when an instance stops running?
+
+If we created the instance with ephemeral storage , the might be lost if the instance stopped running. To prevent the data from getting lost, use Elastic Block Store(EBS), which is persistent storage. This also does auto back in case of any other issues. Also, this helps to maintain the ipv4 address, even when we restart the instance. One can freeze the instance and export it to Amazon S3 under the free tier access of 5Gb limit after which one will be charged.
