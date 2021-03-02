@@ -1,4 +1,3 @@
-# Welcome to the PhotoSite wiki!
 
 This is a Ruby on Rails application that implements only a LITTLE of a Photo Sharing site --specifically the comments section--with data that you pre-enter into a SQL-Lite database. This Ruby on Rails Application has ONLY the following 2 endpoints. 
 
